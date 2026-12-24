@@ -194,7 +194,7 @@ public final class PaymentPopup {
         // Fleeing Pterodactyl silhouettes
         for (int i = 0; i < 3; i++) {
             int px = Math.round(((i * 210f + age * 0.055f) % (sw + 60)) - 30);
-            int py = Math.round(sh * 0.42f + i * 24 + Math.sin(age * 0.008 + i) * 5);
+            int py = (int) Math.round(sh * 0.42f + i * 24 + Math.sin(age * 0.008 + i) * 5);
             int wing = Math.sin(age * 0.015 + i) > 0 ? -3 : 2;
             g.fill(px - 6, py + wing, px, py + 2, sil);
             g.fill(px, py, px + 8, py + 2, sil);
